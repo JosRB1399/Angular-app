@@ -1,0 +1,14 @@
+header {
+  background-color: #5c4033;
+  color: #fff;
+  padding: 1.2rem 0;
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}

@@ -1,0 +1,22 @@
+header, footer {
+  background-color: #1976d2;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+.products {
+  text-align: center;
+  margin: 2rem auto;
+  max-width: 400px;
+}
+
+.products ul {
+  list-style: none;
+  padding: 0;
+}
+
+.products li {
+  padding: 0.5rem;
+  border-bottom: 1px solid #ccc;
+}

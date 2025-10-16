@@ -1,0 +1,74 @@
+<section class="products">
+  <!-- 🔹 Encabezado principal -->
+  <div class="header">
+    <h2 class="title">🛍️ Bienvenido al Catálogo de Productos</h2>
+    <p class="subtitle">
+      Explora nuestra colección exclusiva de tecnología y accesorios al mejor precio 💻🎧📱
+    </p>
+
+    <button class="theme-toggle" (click)="toggleTheme()">
+      {{ isDarkMode ? '🌞 Cambiar a Modo Claro' : '🌙 Cambiar a Modo Oscuro' }}
+    </button>
+  </div>
+
+  <!-- 🔹 Filtros de búsqueda -->
+  <div class="filters">
+    <input
+      type="text"
+      [(ngModel)]="searchTerm"
+      placeholder="🔍 Buscar producto..."
+      class="filter-input"
+    />
+
+    <input
+      type="number"
+      [(ngModel)]="minPrice"
+      placeholder="💵 Precio mínimo (S/)"
+      class="filter-input"
+      min="0"
+    />
+
+    <input
+      type="number"
+      [(ngModel)]="maxPrice"
+      placeholder="💰 Precio máximo (S/)"
+      class="filter-input"
+      min="0"
+    />
+  </div>
+
+  <!-- 🔹 Contenedor de productos -->
+  <div class="product-list">
+    <div class="product-card" *ngFor="let p of filteredProducts">
+      <!-- Imagen -->
+      <div class="product-image-container">
+        <img
+          [src]="p.image"
+          [alt]="p.name"
+          class="product-img"
+          loading="lazy"
+          (error)="onImageError($event)"
+        />
+      </div>
+
+      <!-- Información -->
+      <div class="product-info">
+        <h3 class="product-name">{{ p.name }}</h3>
+        <p class="description">{{ p.description }}</p>
+        <p class="price">💵 {{ 'S/ ' + (p.price | number: '1.2-2') }}</p>
+      </div>
+
+      <!-- Botón -->
+      <button class="btn-add" (click)="addToCart(p)">
+        🛒 Agregar al carrito
+      </button>
+    </div>
+  </div>
+
+  <!-- 🔹 Mensaje si no hay resultados -->
+  <div class="no-results" *ngIf="filteredProducts.length === 0">
+    <p>
+      😕 No se encontraron productos con esos filtros. Intenta con otro término o rango de precios.
+    </p>
+  </div>
+</section>

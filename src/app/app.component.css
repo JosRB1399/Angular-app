@@ -1,0 +1,36 @@
+/* --- Fondo general --- */
+body, html {
+  background-color: #f8e9d2; /* crema suave */
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+/* --- Header --- */
+.main-header {
+  background-color: #5c4033; /* marrón oscuro */
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 1.8rem;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Contenedor principal --- */
+.main-content {
+  background-color: #f8e9d2; /* crema claro */
+  min-height: calc(100vh - 140px);
+  padding: 2rem;
+}
+
+/* --- Footer --- */
+.main-footer {
+  background-color: #5c4033; /* marrón oscuro */
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.15);
+}
